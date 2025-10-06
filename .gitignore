@@ -1,0 +1,15 @@
+*.iml
+.idea/
+node_modules/
+deployment/cloudformation/stack.yaml
+deployment/prometheus/.*
+coverage
+super-linter.log
+dist/
+
+.env
+# Ignore everything inside the directory
+chi_csv_files/*
+
+# But DO NOT ignore the .gitkeep file
+!chi_csv_files/.gitkeep

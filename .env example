@@ -1,0 +1,7 @@
+aws_access_key_id=
+aws_secret_access_key=
+aws_session_token=
+
+chiMappingTableName = your-chi-mapping-table-name
+scotAccountTableName = your-scot-account-table-name
+eligibilityTableName = your-eligibility-table-name
